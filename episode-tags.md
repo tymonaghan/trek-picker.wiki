@@ -8,6 +8,8 @@
 - command and leadership
 - duty and sacrifice
 - war and peace
+- cultural differences
+- parenthood
 
 **tropes**
 - the ship is broken
@@ -19,6 +21,7 @@
 - multi-part
 - bottle (very limited sets/characters)
 - alternate reality
+- serialized vs episodic (PIC vs TNG, but this gets tricky with shows in-between!)
 
 **moments**
 - romance
