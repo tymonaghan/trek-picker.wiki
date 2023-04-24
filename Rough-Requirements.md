@@ -1,7 +1,7 @@
 ### level 0: mvp
 - trek-picker is deployed to the web and accessible from any phone web browser
 - users can view a list of star trek series and episodes
-- users can filter the episodes by tag (e.g. multi-part episode, romance, holodeck, etc)
+- users can filter the episodes by [tag](https://github.com/tymonaghan/trek-picker/wiki/episode-tags) (e.g. multi-part episode, romance, holodeck, etc)
 
 ### level 1 (feature focus)
 - users can log in to trek-picker
